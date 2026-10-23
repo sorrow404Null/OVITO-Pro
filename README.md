@@ -1,0 +1,1 @@
+﻿一句话：把本目录的 z.dll 覆盖进 OVITO Pro 安装目录（原 z.dll 先改名成 z_orig.dll）
